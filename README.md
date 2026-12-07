@@ -1,60 +1,62 @@
 # EYES-remake---3D-GAME
-[![Watch the video][(https://youtu.be/-xfwJazC6QE)]
+<img width="1152" height="605" alt="Screenshot 2026-12-07 at 13 41 21" src="https://github.com/user-attachments/assets/cff7e1fd-98c1-4263-88d4-a667ceeddbf1" />
+
 
 # Overview of the Game
 
 The idea of the project is a short horror game inspired by EYES - the mobile horror game. The player spawns in a scary hospital, where they can walk around and collect keys, while being able to rotate the camera around by moving the mouse, to see their surroundings.
 The goal of the game is to gather all 7 keys hidden across the map, while escaping from a monster patrolling the hallways at random, and chasing the player when found. Genre of the game is a horror game.
 
-# The main parts of the game are:
+# The main parts of the game
 
-Player – rat, moved with the keyboard WASD or arrow keys
-Camera – pivoting around the center of the playfield and rotated around with the mouse. Zooming is done with the mouse scroll
-Food – cheese objects are spawned on the field – one in the beginning and then another one each time a player gathers the previous one. Each cheese gives 1 point to the player.
-Enemies – cats, they are spawn in random places at the edge of the play field and moved towards the position of the player at the time of their spawning. Take 1 live from the player on collision and are destroyed if they touch the edges of the play field
-Playfield – close off space where the player can freely move. They player cannot go out of the field.
-Lives – the player starts with 3 lives, once all lives are removed the game ends
-Game features:
+* Player – First person player, moved with the keyboard WASD keys. Input key E is used for interaction.
+* Camera – A first-person camera that follows the player's movement. Looking around with the mouse.
+* Keys - Collectable keys around the map, by pressing E when facing a key. The player visibly holds the keys up, after picking them up.
+* Enemies – Monster/scary girl. She is spawned in a corner of the map, at the edge of the play field. The enemy patrols random points across the map, by using NavMesh pathfinding to navigate the environment. When the enemy finds the player, it will follow the player into a "chase".
+* Environment – A 3D scary hospital level created using unity cubes as walls, and imported assets from SketchFab. 
 
-Positions of food and enemies are randomly selected each time helping with replayability.
-The difficulty of the game changes with time, making it harder
-The game keeps track of a score
+# Game features
+
+* First-person player movement and camera controls.
+* Interactive sounds when interacting with keys and doors.
+* Immersive environment created by background music and aftereffects.
+* Custom level design by using pre-made assets, and custom lighting throughout the level, by using different light sources.
+* AI-controlled enemy using NavMesh pathfinding.
+* Patrol path for the enemy is randomised each time, helping with replayability.
+* Navigation around obstacles and walls.
 
 # Running It
 
-Download Unity >= 2021.2.14f
-Clone or Download the project
-The game requires a computer with a mouse and keyboard
-Project Parts
+1. Download Unity 6000.3.6f1
+2. Clone or Download the project
+3. The game requires a computer with a mouse and keyboard
 
 # Scripts
 
-CameraMoving – used for rotation and zooming of the camera
-ChangeScore – used for updating the UI
-EatFood – used to keep track of collisions with the food and updating score
-EnemyBehaviour – used for enemy movement and tracking enemy collisions with the player and the world
-MoveCharacter – used for moving the character using rigidbody physics and rotate the movement based on camera position
-ObjectSpawner – used for spawning enemies, keeping tracking of a timer and changing the difficulty of the game
-ScoreKeeper – keeps reference to the player lives, the score and if the game ending is triggered.
+* EasyDoor - An easy script used for opening doors, closing them and playing the right sound.
+* OutlineEnable - Outline settings. This has been used for the doors and keys.
+* EnemyAIPatrol - Controls enemy movement and navigation using NavMesh Agent and NavMesh Surface.
+* PlayerCasting - Documents if the player has hit something and how close the player is to different objects by using Raycast.
+* KeyPickUp - Controls the key-pick up action and text. Handles the transformation of keys standing on objects, to keys in-hand.
+* UIController - Controls the UI for the key-pick up and cursor. 
 
-# Models & Prefabs
+# Models & Prefabs COPIED!! not yet changed
 
-A model of the cheese downloaded from sketchfab
-Rat and cat models made with Unity primitives
-Task	Time it Took (in hours)
-Setting up Unity, making a project in GitHub	0.5
-Research and conceptualization of game idea	1
-Searching for 3D models - cheese	0.5
-Building 3D models from scratch -cat, rat, field	1
-Making camera movement controls and initial testing	1
-Player movement	0.5
-Combining player movement with camera orientation, bugfixing	1.5
-Building the random spawning of cheeses and fixing spawning bugs	1
-Building enemy random spawners, randomizing starting positions	2
-Making timers and connecting enemy spawning and game difficulty	1.5
-Making UI elements and research into TextMesh Pro	1.5
-Collisions and bugfixing error with multiple collision all at once	0.5
-Playtesting and bugfixing fringe cases in rigidbody incorrect physics	1.5
-Code documentation	1
-Making readme	0.5
-All	15.5
+| Task | Time it Took (in hours) |
+|---|---:|
+| Setting up Unity project and initial project configuration | 0.5 |
+| Installing and creating the 3D level using ProBuilder | 1 |
+| Implementing player movement and camera controls | 1 |
+| Creating weapon system and bullet shooting mechanics | 3 |
+| Implementing bullet physics using Rigidbody and collisions | 0.5 |
+| Creating bullet impact particle effects | 0.5 |
+| Implementing bullet holes on walls and targets | 0.5 |
+| Creating enemy target and health/damage system | 1 |
+| Implementing wall lighting using Spot Lights | 0.5 |
+| Setting up NavMesh Surface and baking the navigation mesh | 1 |
+| Collisions and bugfixing errors with multiple collisions at once | 0.5 |
+| Implementing enemy AI using NavMesh Agent and BotAI | 1.5 |
+| Playtesting, debugging and fixing implementation errors | 1 |
+| Code documentation | 0.5 |
+| Creating README | 1 |
+| **All** | **14** |
