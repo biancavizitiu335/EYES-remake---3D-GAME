@@ -40,23 +40,36 @@ The goal of the game is to gather all 7 keys hidden across the map, while escapi
 * KeyPickUp - Controls the key-pick up action and text. Handles the transformation of keys standing on objects, to keys in-hand.
 * UIController - Controls the UI for the key-pick up and cursor. 
 
-# Models & Prefabs COPIED!! not yet changed
+# Time table
+I know the time table seems like a lot of time spent on the game, but I am not yet experienced in using unity and programming, so many simple things took a long time, and many problems and bugs occurred along the way. Therefore, I have spent a lot of time coding and fixing stuff, and even though they may seem simple, it was time-consuming. I also enjoy level development, so the majority of my time has been spent on that, and it has made time go by really fast.
 
 | Task | Time it Took (in hours) |
 |---|---:|
 | Setting up Unity project and initial project configuration | 0.5 |
-| Installing and creating the 3D level using ProBuilder | 1 |
-| Implementing player movement and camera controls | 1 |
-| Creating weapon system and bullet shooting mechanics | 3 |
-| Implementing bullet physics using Rigidbody and collisions | 0.5 |
-| Creating bullet impact particle effects | 0.5 |
-| Implementing bullet holes on walls and targets | 0.5 |
-| Creating enemy target and health/damage system | 1 |
-| Implementing wall lighting using Spot Lights | 0.5 |
-| Setting up NavMesh Surface and baking the navigation mesh | 1 |
-| Collisions and bugfixing errors with multiple collisions at once | 0.5 |
-| Implementing enemy AI using NavMesh Agent and BotAI | 1.5 |
-| Playtesting, debugging and fixing implementation errors | 1 |
-| Code documentation | 0.5 |
-| Creating README | 1 |
-| **All** | **14** |
+| Trying to make a level in blender, without making it work in the end | 2 |
+| Installing and implementing player movement and camera controls | 0.5 |
+| Searching for 3D models | 2 |
+| Creating the floorplan, walls, ground & box colliders | 3 |
+| Creating the environment with pre-made assets | 10.5 |
+| Creating the door interaction | 3 |
+| Creating the key interaction and key-held transformation | 3 |
+| Implementing lighting, sounds and camera effects | 3 |
+| Setting up NavMesh Surface and baking the navigation mesh | 0.5 |
+| Implementing enemy AI using NavMesh Agent | 1.5 |
+| Building enemy randomised pathing and chase | 1 |
+| Collisions and bugfixing errors with colliders | 4 |
+| Making UI elements and TextMesh Pro | 2 |
+| Playtesting, debugging and fixing implementation errors | 3 |
+| Making GitHub repository work | 3 |
+| Creating README & poster | 1.5 |
+| **All** | **44** |
+
+# Future work
+These are things I would have implemented if I had more time to do so:
+* An actual working chase where the enemy runs after the player & sound effect for it
+* Enemy losing interest after player has gotten out of chase/range
+* Implement random jumpscares
+* Implement ending screen with "you survived" when all 7 keys are found
+* Implement ending screen with "you died" when chased and caught by the enemy
+* Implement story introduction cutscene in the start
+* Make another level on top and stairs so the enemy has a bigger patrol area
