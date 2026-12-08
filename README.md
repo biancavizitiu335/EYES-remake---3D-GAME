@@ -69,7 +69,6 @@ These are things I would have implemented if I had more time to do so:
 * An actual working chase where the enemy runs after the player & sound effect for it
 * Enemy losing interest after player has gotten out of chase/range
 * Implement random jumpscares
-* Implement ending screen with "you survived" when all 7 keys are found
 * Implement ending screen with "you died" when chased and caught by the enemy
 * Implement story introduction cutscene in the start
 * Make another level on top and stairs so the enemy has a bigger patrol area
