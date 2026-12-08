@@ -68,7 +68,13 @@ I know the time table seems like a lot of time spent on the game, but I am not y
 These are things I would have implemented if I had more time to do so:
 * An actual working chase where the enemy runs after the player & sound effect for it
 * Enemy losing interest after player has gotten out of chase/range
+* Flickering lights set on a timer so it activates randomly
+* Flickering lights when monster nearby
+* More scary sound effects, especially when monster is nearby
+* More UI leading the player through the game, like arrows towards the first key or a light preface over intractable things showcasing that it can be used
 * Implement random jumpscares
 * Implement ending screen with "you died" when chased and caught by the enemy
 * Implement story introduction cutscene in the start
 * Make another level on top and stairs so the enemy has a bigger patrol area
+* Make an "exit" door for when all the keys are found, and replace sudden end screen with having to go to the door and open it to win
+* The "eyes" mechanic from the original game, where you can actively see through the monsters eyes for a limited time
