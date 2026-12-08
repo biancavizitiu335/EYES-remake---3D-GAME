@@ -52,7 +52,7 @@ public class EnemyAIPatrol : MonoBehaviour
             0, patrolPoints.Length
         );
 
-        agent.SetDestination(
+            agent.SetDestination(
             patrolPoints[randomIndex].position
         );
     }

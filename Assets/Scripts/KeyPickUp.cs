@@ -9,6 +9,7 @@ public class KeyPickUp : MonoBehaviour
     [SerializeField] GameObject tableKey;
     [SerializeField] GameObject handKey;
     [SerializeField] AudioSource key;
+    public KeyCounter keyCounter;
 
     void Update()
     {
@@ -20,6 +21,7 @@ public class KeyPickUp : MonoBehaviour
                 this.GetComponent<BoxCollider>().enabled = false;
                 tableKey.SetActive(false);
                 handKey.SetActive(true);
+                keyCounter.AddKey();
             }
         }
     }
